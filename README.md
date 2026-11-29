@@ -1,5 +1,5 @@
 Details 
-> FD-MVSNet
+> FDMVS: An Unsupervised Multiview Stereo Based on Frequency-Domain Perception Contrastive Consistency
 >
 ## ⚙ Setup
 #### 1. Recommended environment
